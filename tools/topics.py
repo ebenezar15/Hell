@@ -8,6 +8,7 @@ STAGES = [
  ("words", "The Words", "Four different words became one English \"Hell\"", [
    ("philology", "Sheol, Hades, Gehenna, Tartarus", [("jew",3),("hfd",3)]),
    ("hellcount", "How Often Does \"Hell\" Appear?", []),
+   ("olam", "Olam and Aionios: Forevers That End", []),
  ]),
  ("history", "How We Got Here", "From ancient myths to modern pulpits", [
    ("pagan", "Hell Before the Bible: Pagan Views", [("jew",4)]),
@@ -49,6 +50,7 @@ STAGES = [
    ("jude", "Jude: Sodom and Eternal Fire", [("jew",35),("hfd",25)]),
    ("bookoflife", "The Book of Life", [("jew",36),("hfd",26)]),
    ("lakeoffire", "The Lake of Fire", [("jew",37),("hfd",27)]),
+   ("lakeidentity", "Who Is Thrown Into the Lake of Fire?", []),
    ("isaiah33", "Who Can Dwell With Everlasting Burnings?", []),
    ("james36", "A Tongue Set on Fire by Gehenna", []),
    ("verdict", "What the Verses Add Up To", [("jew",38)]),
@@ -70,6 +72,7 @@ STAGES = [
  ], ["sheepgoats", "lazarus", "narrow"]),
  ("character", "God's Character on Trial", "Does endless torment fit the God of the Bible?", [
    ("testcharacter", "ECT and the Test of God's Character", [("hfd",29)]),
+   ("mercymoment", "Anger for a Moment, Kindness Forever", []),
    ("freewill", "Can Free Will Justify It?", [("hfd",30)]),
    ("seesus", "He Truly Sees Us", [("hfd",31)]),
    ("understandsevil", "God Understands Evil", [("hfd",32)]),
@@ -84,6 +87,7 @@ STAGES = [
    ("meaning", "What Is Life's Meaning?", [("jew",44)]),
    ("everyknee", "Every Knee, Every Tongue", [("jew",45)]),
    ("evangelizing", "Then Why Evangelize?", [("hfd",35)]),
+   ("destination", "A Destination or an Identity?", []),
    ("nde", "Near-Death Experiences", [("hfd",36)]),
    ("conclusion", "Conclusion and Final Word", [("jew",46),("hfd",37),("hfd",38)]),
  ]),

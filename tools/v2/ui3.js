@@ -236,7 +236,8 @@ function roomMap(s, si) {
 
 // ---------- living diagrams: play entrance animation when first seen ----------
 const playIO = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('play'); playIO.unobserve(e.target); } }), { threshold: .2 }) : null;
-function observePlay(root) { if (!playIO) return; $$('.viz, .mm-wrap, .rmap, .illus, .tl-axis', root).forEach(el => playIO.observe(el)); }
+function fitSvgText(root) { requestAnimationFrame(() => $$('svg text[data-w]', root).forEach(el => { el.style.fontSize = ''; const w = +el.dataset.w, l = el.getComputedTextLength(); if (l > w) el.style.fontSize = (parseFloat(getComputedStyle(el).fontSize) * w / l).toFixed(1) + 'px'; })); }
+function observePlay(root) { fitSvgText(root || document); if (!playIO) return; $$('.viz, .mm-wrap, .rmap, .illus, .tl-axis', root).forEach(el => playIO.observe(el)); }
 document.addEventListener('click', e => { const b = e.target.closest('[data-replay]'); if (!b) return; const v = b.closest('.viz'); v.classList.remove('play'); void v.offsetWidth; v.classList.add('play'); });
 
 // ---------- story mode ----------

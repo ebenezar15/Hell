@@ -201,4 +201,80 @@ window.ILLUSTRATIONS = {
       <g data-hot="harvest" class="hot"><path d="M300 60 q20 -40 40 0" class="i-sickle"/><text x="320" y="88" class="i-sub" text-anchor="middle">harvest</text></g>
     </svg>`
   },
+  lakeidentity: {
+    title: 'Who is cast into the lake?',
+    caption: 'Revelation names who is thrown in: the beast, the false prophet, the devil, then Death and Hades. This reading sees the murderer and the liar consumed, while the overcomer rises as a son (Revelation 21:7). Tap each figure.',
+    hotspots: [
+      { id: 'beast', label: 'The beast', text: 'Revelation 13:15: the beast causes those who will not worship its image to be killed: the murderer. Revelation 19:20: cast alive into the lake of fire.' },
+      { id: 'prophet', label: 'The false prophet', text: 'Revelation 19:20: the false prophet deceived those who received the mark and worshipped the image: the liar who leads into idolatry.' },
+      { id: 'devil', label: 'The devil', text: 'Revelation 20:10: the devil who deceived them was cast into the lake. Jesus called him "a murderer from the beginning… a liar, and the father of it" (John 8:44).' },
+      { id: 'death', label: 'Death and Hades', text: 'Revelation 20:14: death and Hades were cast into the lake of fire. This is the second death.' },
+      { id: 'lake', label: 'The lake', text: 'Revelation 21:8 lists the fearful, unbelieving, murderers, idolaters and liars. This reading sees these traits consumed. Revelation 20:15 also speaks of those not found in the book of life: see the objections.' },
+      { id: 'son', label: 'The overcomer', text: 'Revelation 21:7: "He that overcometh shall inherit all things; and I will be his God, and he shall be my son."' },
+    ],
+    svg: `<svg viewBox="0 0 640 400" role="img" aria-label="The beast, the false prophet, the devil and Death and Hades falling into a lake of fire while an overcomer rises">
+      <rect width="640" height="400" class="i-sky"/>
+      <g data-hot="lake" class="hot"><ellipse cx="270" cy="345" rx="250" ry="42" class="i-lake"/>${[0,1,2,3,4,5,6,7,8].map(k => `<path class="flick" style="animation-delay:${(k * .17).toFixed(2)}s" d="M${70 + k * 50} 345 q10 -28 20 0 q10 -38 20 0" fill="none" stroke-width="3.5" stroke-linecap="round" class-name="i-flame-s"/>`).join('').replace(/class-name="i-flame-s"/g, '').replace(/<path class="flick"/g, '<path class="flick i-flame-s"')}<text x="270" y="392" class="i-lbl" text-anchor="middle">lake of fire</text></g>
+      <g data-hot="beast" class="hot"><g class="drop" style="--i:0"><circle cx="90" cy="150" r="30" class="i-beast"/><path d="M70 126 l-10 -26 l20 16 M110 126 l10 -26 l-20 16" class="i-horn2"/><circle cx="80" cy="146" r="4" class="i-eye"/><circle cx="100" cy="146" r="4" class="i-eye"/></g><path d="M90 190 L110 300" class="flow-dash i-arrow"/><text x="90" y="62" class="i-lbl" data-w="104" text-anchor="middle">beast</text><text x="90" y="82" class="i-sub" data-w="104" text-anchor="middle">murderer</text></g>
+      <g data-hot="prophet" class="hot"><g class="drop" style="--i:1"><circle cx="200" cy="140" r="16" class="i-person2"/><rect x="186" y="158" width="28" height="40" rx="8" class="i-person2"/><path d="M220 124 h52 a8 8 0 0 1 8 8 v16 a8 8 0 0 1 -8 8 h-40 l-10 10 v-10 h-2 a8 8 0 0 1 -8 -8 z" class="i-bubble"/><text x="248" y="146" class="i-sub2" text-anchor="middle">lies</text></g><path d="M200 205 L215 300" class="flow-dash i-arrow"/><text x="200" y="62" class="i-lbl" data-w="110" text-anchor="middle">false prophet</text><text x="200" y="82" class="i-sub" data-w="110" text-anchor="middle">liar</text></g>
+      <g data-hot="devil" class="hot"><g class="drop" style="--i:2"><path d="M300 190 c20 -40 -30 -50 0 -80 c30 -30 60 10 40 30" class="i-serpent"/><circle cx="342" cy="138" r="5" class="i-eye"/></g><path d="M320 200 L320 300" class="flow-dash i-arrow"/><text x="330" y="42" class="i-lbl" data-w="108" text-anchor="middle">devil</text><text x="330" y="62" class="i-sub" data-w="108" text-anchor="middle">murderer and liar</text></g>
+      <g data-hot="death" class="hot"><g class="drop" style="--i:3"><circle cx="440" cy="150" r="24" class="i-skull"/><circle cx="432" cy="146" r="5" class="i-hole2"/><circle cx="448" cy="146" r="5" class="i-hole2"/><rect x="430" y="168" width="20" height="10" rx="3" class="i-skull"/></g><path d="M440 190 L420 300" class="flow-dash i-arrow"/><text x="440" y="62" class="i-lbl" data-w="104" text-anchor="middle">death and</text><text x="440" y="82" class="i-lbl" data-w="104" text-anchor="middle">Hades</text></g>
+      <g data-hot="son" class="hot"><circle class="halo" cx="580" cy="150" r="34" style="fill:var(--water);opacity:.4"/><g class="rise"><circle cx="580" cy="132" r="14" class="i-son"/><path d="M566 150 h28 v40 h-28 z" class="i-son"/><path d="M560 150 l-14 -18 M600 150 l14 -18" class="i-sonarm"/></g><path d="M580 300 L580 215" class="flow-dash i-up"/><text x="580" y="240" class="i-lbl" data-w="112" text-anchor="middle">overcomer</text><text x="580" y="260" class="i-sub" data-w="112" text-anchor="middle">a son (Rev 21:7)</text></g>
+    </svg>`
+  },
+  olam: {
+    title: 'Five "forevers" that ended',
+    caption: 'The Hebrew olam, rendered "for ever" or "everlasting", often describes something lasting for an age. Each bar grows to the point where Scripture itself shows it ending. Tap a row.',
+    hotspots: [
+      { id: 'priest', label: 'Aaronic priesthood', text: 'Exodus 40:15 calls it "an everlasting priesthood". Hebrews 7:11-18 says the priesthood changed and the former command was set aside.' },
+      { id: 'sabbath', label: 'Sabbath covenant', text: 'Exodus 31:16: "a perpetual covenant". Hebrews 4:8-9 speaks of "another day", a Sabbath rest that remains for the people of God.' },
+      { id: 'law', label: 'Old covenant', text: 'Leviticus 24:8: "an everlasting covenant". Hebrews 8:13: God has "made the first old"; 2 Corinthians 3:11-13 speaks of what was "done away".' },
+      { id: 'temple', label: 'Solomon’s temple', text: '1 Kings 8:13: a house for God to dwell in "for ever". It was destroyed by Babylon in 586 BC.' },
+      { id: 'jonah', label: 'Jonah in the deep', text: 'Jonah 2:6: "the earth with her bars was about me for ever: yet hast thou brought up my life from corruption". His "for ever" lasted three days.' },
+    ],
+    svg: `<svg viewBox="0 0 640 360" role="img" aria-label="Five horizontal bars labelled olam, each stopping at an end marker">
+      <rect width="640" height="360" class="i-land"/>
+      <text x="20" y="30" class="i-sub">"olam" — for ever</text><text x="620" y="30" class="i-sub" text-anchor="end">where it ended</text>
+      ${[['priest', 'Aaronic priesthood', 'Exodus 40:15', 'Hebrews 7'], ['sabbath', 'Sabbath covenant', 'Exodus 31:16', 'Hebrews 4'], ['law', 'Old covenant', 'Leviticus 24:8', 'Hebrews 8:13'], ['temple', 'Solomon’s temple', '1 Kings 8:13', '586 BC'], ['jonah', 'Jonah in the deep', 'Jonah 2:6', 'three days']].map(([id, l, r, e], k) => `<g data-hot="${id}" class="hot"><text x="20" y="${78 + k * 60}" class="i-lbl" data-w="172">${l}</text><text x="20" y="${96 + k * 60}" class="i-sub" data-w="172">${r}</text><rect class="growx i-bar" style="--i:${k}" x="200" y="${66 + k * 60}" width="${300 - k * 30}" height="26" rx="13"/><text x="${215}" y="${84 + k * 60}" class="i-on-bar">olam</text><g class="endmk" style="--i:${k}"><rect x="${503 - k * 30}" y="${60 + k * 60}" width="6" height="38" rx="3" class="i-end"/><text x="${520 - k * 30}" y="${84 + k * 60}" class="i-sub">${e}</text></g></g>`).join('')}
+    </svg>`
+  },
+  mercymoment: {
+    title: 'The Bible’s arithmetic',
+    caption: 'The deadline doctrine gives mercy a lifetime and wrath eternity. Scripture gives anger a moment and kindness for ever (Isaiah 54:8; Psalm 30:5). Tap each row.',
+    hotspots: [
+      { id: 'deadline', label: 'The deadline doctrine', text: 'At death, mercy expires and anger becomes endless. This argument calls that "justice permanently unsatisfied".' },
+      { id: 'bible', label: 'The Bible’s arithmetic', text: '"His anger lasts only a moment" (Psalm 30:5). "With everlasting kindness I will have compassion on you" (Isaiah 54:8). "He will not… harbor his anger forever" (Psalm 103:9).' },
+    ],
+    svg: `<svg viewBox="0 0 640 330" role="img" aria-label="Two pairs of bars: the deadline doctrine with short mercy and endless wrath, crossed out, and the Bible's arithmetic with short anger and endless kindness">
+      <rect width="640" height="330" class="i-land"/>
+      <g data-hot="deadline" class="hot"><text x="20" y="34" class="i-lbl">the deadline doctrine</text>
+        <text x="20" y="72" class="i-sub" data-w="84">mercy</text><rect class="growx i-mercy" style="--i:0" x="110" y="58" width="120" height="22" rx="11"/><text x="240" y="74" class="i-sub">a lifetime</text>
+        <text x="20" y="112" class="i-sub" data-w="84">wrath</text><rect class="growx i-wrath" style="--i:1" x="110" y="98" width="470" height="22" rx="11"/><text x="590" y="114" class="i-lbl">∞</text>
+        <path class="strike" pathLength="1" d="M14 136 L620 44" style="stroke:var(--bad);stroke-width:5;stroke-linecap:round;fill:none"/></g>
+      <g data-hot="bible" class="hot"><text x="20" y="194" class="i-lbl">the Bible's arithmetic</text>
+        <text x="20" y="232" class="i-sub" data-w="84">anger</text><rect class="growx i-wrath" style="--i:2" x="110" y="218" width="34" height="22" rx="11"/><text x="154" y="234" class="i-sub">a moment</text>
+        <text x="20" y="272" class="i-sub" data-w="84">kindness</text><rect class="growx i-kind" style="--i:3" x="110" y="258" width="470" height="22" rx="11"/><text x="590" y="274" class="i-lbl">∞</text>
+        <text x="110" y="310" class="i-sub">Isaiah 54:8 · Psalm 30:5 · Psalm 103:9 · Micah 7:18 · Lamentations 3:31</text></g>
+    </svg>`
+  },
+  destination: {
+    title: 'Two ways to tell the good news',
+    caption: 'One starts from your death and a destination. The other starts from what Jesus’ death accomplished and who it made you. Tap each path.',
+    hotspots: [
+      { id: 'dest', label: 'A destination', text: '"If you die tonight, do you know where you’re going?" Fear is used to produce faith and the threat of punishment to produce repentance.' },
+      { id: 'ident', label: 'An identity', text: 'While we were still sinners Christ died for us (Romans 5:8). God’s kindness leads to repentance (Romans 2:4); faith works through love (Galatians 5:6); his blood made us kings and priests (Revelation 1:5-6).' },
+    ],
+    svg: `<svg viewBox="0 0 640 360" role="img" aria-label="Two paths: a destination path driven by fear, and an identity path driven by love that leads to manifesting Christ's life">
+      <rect width="640" height="360" class="i-land"/>
+      <g data-hot="dest" class="hot"><text x="20" y="34" class="i-lbl">a destination</text>
+        ${[['die tonight?', 0], ['fear', 1], ['escape', 2], ['waiting', 3]].map(([l, k]) => `<g class="drop" style="--i:${k}"><rect x="${20 + k * 152}" y="52" width="130" height="44" rx="22" class="i-node-bad"/><text x="${85 + k * 152}" y="79" text-anchor="middle" class="i-on-node">${l}</text></g>`).join('')}
+        <path d="M150 74 h22 M302 74 h22 M454 74 h22" class="i-arrow-bad"/><text x="20" y="124" class="i-quote">"Where will you go if you die tonight?"</text></g>
+      <g data-hot="ident" class="hot"><text x="20" y="168" class="i-lbl">an identity</text>
+        <path id="idpath" d="M85 208 C 160 208 160 268 240 268 C 320 268 320 208 400 208 C 480 208 480 268 560 268" class="i-path-good"/>
+        ${[['love revealed', 85, 208], ['eyes opened', 240, 268], ['repentance', 400, 208], ['manifest his life', 560, 268]].map(([l, x, y], k) => `<g class="drop" style="--i:${k + 4}"><rect x="${x - 66}" y="${y - 22}" width="132" height="44" rx="22" class="i-node-good"/><text x="${x}" y="${y + 5}" text-anchor="middle" class="i-on-node">${l}</text></g>`).join('')}
+        <circle r="6" class="i-spark"><animateMotion dur="5s" repeatCount="indefinite"><mpath href="#idpath"/></animateMotion></circle>
+        <circle r="6" class="i-spark"><animateMotion dur="5s" begin="2.5s" repeatCount="indefinite"><mpath href="#idpath"/></animateMotion></circle>
+        <text x="20" y="330" class="i-quote">"Whose life will you manifest when you wake up tomorrow?"</text></g>
+    </svg>`
+  },
 };
