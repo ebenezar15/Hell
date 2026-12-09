@@ -32,6 +32,7 @@ if k == 'parable':
     if not 3 <= len(dec) <= 8: errs.append('parable.decoder must have 3-8 rows')
     for i, r in enumerate(dec): W(r.get('symbol'), 8, f'decoder[{i}].symbol'); W(r.get('traditional'), 16, f'decoder[{i}].traditional'); W(r.get('original'), 30, f'decoder[{i}].original')
 known = set('philology gehenna eternal sheepgoats darkness lazarus unquenchable narrow awayfromme fearwhom destruction lakeoffire jude tartarus early late augustine infinite justice hellfirejustice wrath everyknee freewill evangelizing nofear testcharacter lovefear'.split())
+known |= {f[:-5] for f in os.listdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'topics')) if f.endswith('.json')}
 for r in d.get('related', []):
     if r not in known: errs.append(f'related id unknown: {r}')
 if re.search(r'Eitan|Englehart|Jamie', json.dumps(d, ensure_ascii=False)): errs.append('author name appears')

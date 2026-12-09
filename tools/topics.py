@@ -13,6 +13,7 @@ STAGES = [
  ("history", "How We Got Here", "From ancient myths to modern pulpits", [
    ("pagan", "Hell Before the Bible: Pagan Views", [("jew",4)]),
    ("origins", "Where Our Picture of Hell Came From", []),
+   ("sevenpieces", "The Seven Ancient Pieces of Hell", []),
    ("jewish", "Repentance and Salvation in Jewish Thought", [("jew",2),("jew",5)]),
    ("secondtemple", "Hell in Second Temple Judaism", []),
    ("early", "Early Christianity's Views", [("jew",6),("hfd",4)]),

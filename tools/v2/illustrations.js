@@ -277,4 +277,49 @@ window.ILLUSTRATIONS = {
         <text x="20" y="330" class="i-quote">"Whose life will you manifest when you wake up tomorrow?"</text></g>
     </svg>`
   },
+  sevenpieces: {
+    title: 'Seven pieces, one picture',
+    caption: 'Seven older ideas fly in and lock together into the picture of hell held around 150 CE. Tap each piece to see what it added and what the sources say.',
+    hotspots: [
+      { id: 'egypt', label: 'Egyptian scales', text: 'The heart was weighed against the feather of Ma\'at. A heavy heart was eaten by Ammit: a second death, not endless pain. Egypt\'s netherworld books also show fiery pits for the damned.' },
+      { id: 'persia', label: 'Persian bridge', text: 'Every soul crossed the Chinvat Bridge, wide for the righteous, razor-thin for the wicked. At the end all rise, molten metal purifies everyone and the House of Lies is destroyed. The detailed texts are 9th century CE.' },
+      { id: 'gehenna', label: 'Jewish valley', text: 'Gehenna, the Hinnom valley of child sacrifice, became Jeremiah\'s Valley of Slaughter (Jeremiah 7:32). Later visionaries made it a fiery pit; Jesus aimed it at hypocrites and those who make little ones stumble.' },
+      { id: 'greece', label: 'Greek soul', text: 'Plato\'s immortal soul faced a courtroom after death. Most were punished, purified and reborn; the incurable stayed in Tartarus forever. A soul that cannot die is what makes endless punishment possible.' },
+      { id: 'enoch', label: 'Enoch\'s Watchers', text: '1 Enoch turned Genesis 6:1-4 into an epic of rebel angels chained in darkness until judgment. Jude 14-15 quotes it; 2 Peter 2:4 echoes it.' },
+      { id: 'macc', label: 'Maccabean martyrs', text: 'Under Antiochus IV (167 BCE) the faithful were tortured to death. Daniel 12:2 promised that many who sleep would rise, some to everlasting life, some to everlasting shame.' },
+      { id: 'rome', label: 'Roman punishment', text: 'Rome used fire, beasts and crosses. Polycarp contrasted Rome\'s hour-long fire with the fire of judgment. Tertullian and the Apocalypse of Peter pictured God\'s justice with Rome\'s torturers.' },
+      { id: 'core', label: 'By 150 CE', text: 'Judgment by deeds, imprisoned fallen angels, fire, the immortal soul and a final verdict were all in place. But Justin, Irenaeus, Clement and Origen still disagreed on how it ends.' }
+    ],
+    svg: `<svg viewBox="0 0 640 520" role="img" aria-label="Seven colored pieces, from Egypt, Persia, the Hinnom valley, Greece, Enoch, the Maccabees and Rome, fly in and form a ring around the words: by 150 CE the Christian hell had all its parts, but nothing was settled">
+      <rect width="640" height="520" class="i-land"/>
+      <circle cx="320" cy="260" r="124" class="i-ring7"/>
+      ${[['egypt', 'Egypt', '#c4a447', 'M0 -16V14M-10 14H10M-17 -10H17M-17 -10L-23 4H-11ZM17 -10L11 4H23Z'],
+         ['persia', 'Persia', '#d97236', 'M-20 10Q0 -22 20 10M-13 0V9M-6.5 -5V9M0 -7V9M6.5 -5V9M13 0V9M-22 10H22'],
+         ['gehenna', 'Gehenna', '#4a4a4a', 'M0 -18C12 -6 13 3 9 10C5 17 -5 17 -9 10C-12 3 -7 -5 0 -18ZM0 2C5 7 4 13 0 14C-4 13 -4 7 0 2Z'],
+         ['greece', 'Greece', '#335fa3', 'M0 -13V15M0 -5C-8 -19 -21 -15 -17 -3C-15 3 -6 3 0 -1M0 -5C8 -19 21 -15 17 -3C15 3 6 3 0 -1M0 3C-6 5 -13 13 -7 16C-3 17 0 11 0 7M0 3C6 5 13 13 7 16C3 17 0 11 0 7M0 -13L-5 -19M0 -13L5 -19'],
+         ['enoch', 'Enoch', '#66419a', 'M-19 7L-7 -5A6 6 0 0 1 2 4L-10 16A6 6 0 0 1 -19 7ZM19 -7L7 5A6 6 0 0 1 -2 -4L10 -16A6 6 0 0 1 19 -7Z'],
+         ['macc', 'Maccabees', '#44885a', 'M-14 10A14 14 0 0 1 14 10ZM0 -19V-12M-13 -14L-9 -9M13 -14L9 -9M-21 -2H-16M21 -2H16M-23 10H23'],
+         ['rome', 'Rome', '#842835', 'M-16 -14H16M-12 -10H12M-7 -10V14M0 -10V14M7 -10V14M-13 16H13']]
+        .map(([id, name, col, icon], k) => {
+          const a = (-115 + k * 360 / 7) * Math.PI / 180, c = Math.cos(a), s = Math.sin(a);
+          const P = (r, w) => [(320 + c * r - s * w).toFixed(1), (260 + s * r + c * w).toFixed(1)].join(' ');
+          const ix = (320 + c * 186).toFixed(1), iy = (260 + s * 186).toFixed(1);
+          return `<g data-hot="${id}" class="hot"><g class="fly7" style="--i:${k};--dx:${(c * 150).toFixed(0)}px;--dy:${(s * 150).toFixed(0)}px">
+            <path d="M${P(104, 0)} L${P(246, -78)} L${P(246, 78)} Z" fill="${col}" class="i-piece7"/>
+            <g transform="translate(${ix} ${iy - 12}) scale(1.25)"><path d="${icon}" class="i-pic7"/></g>
+            <text x="${ix}" y="${+iy + 32}" text-anchor="middle" class="i-p7lbl" data-w="84">${name}</text></g></g>`;
+        }).join('')}
+      <g data-hot="core" class="hot"><g class="pop7">
+        <circle cx="320" cy="260" r="112" class="i-core7"/>
+        <text x="320" y="200" text-anchor="middle" class="i-core7h" data-w="196">By 150 CE, the Christian</text>
+        <text x="320" y="222" text-anchor="middle" class="i-core7h" data-w="196">hell had all its parts.</text>
+        <path d="M262 236H378" class="i-core7rule"/>
+        <text x="320" y="256" text-anchor="middle" class="i-core7s" data-w="190">Judgment by deeds · Fallen angels</text>
+        <text x="320" y="274" text-anchor="middle" class="i-core7s" data-w="190">Fire · Immortal soul · Final verdict</text>
+        <path d="M262 288H378" class="i-core7rule"/>
+        <g class="late7"><text x="320" y="314" text-anchor="middle" class="i-core7n" data-w="196">But nothing was settled.</text></g>
+        <path d="M290 324L326 350M328 322L290 352" pathLength="1" class="strike i-x7"/>
+      </g></g>
+    </svg>`
+  },
 };

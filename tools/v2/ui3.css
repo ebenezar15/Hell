@@ -309,3 +309,23 @@ body.story-open { overflow: hidden; }
 .illus .i-on-node { font-size: 16px; }
 .illus .i-quote { fill: var(--ink); font: italic 700 17px var(--font); opacity: .8; }
 .illus [data-ill="lakeidentity"] .i-sub, .illus[data-ill="lakeidentity"] .i-sub { font-size: 15px; }
+
+/* --- seven pieces wheel --- */
+.illus .i-ring7 { fill: none; stroke: var(--line); stroke-width: 2; stroke-dasharray: 4 10; transform-box: fill-box; transform-origin: center; animation: spin7 40s linear infinite; }
+@keyframes spin7 { to { transform: rotate(360deg); } }
+.illus .i-piece7 { stroke: var(--surface); stroke-width: 3; stroke-linejoin: round; }
+.illus .i-pic7 { fill: none; stroke: #fff; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.illus .i-p7lbl { fill: #fff; font: 800 15px var(--font); }
+.illus .i-core7 { fill: var(--surface); stroke: var(--ink); stroke-width: 2; }
+.illus .i-core7h { fill: var(--ink); font: 800 17px var(--font); }
+.illus .i-core7s { fill: var(--muted); font: 600 12px var(--font); }
+.illus .i-core7n { fill: var(--bad); font: 800 17px var(--font); }
+.illus .i-core7rule { stroke: var(--bad); stroke-width: 2; }
+.illus .i-x7 { fill: none; stroke: var(--bad); stroke-width: 5; stroke-linecap: round; }
+@keyframes fly7 { from { transform: translate(var(--dx), var(--dy)) rotate(-30deg) scale(.4); opacity: 0; } }
+.illus.play .fly7 { transform-box: fill-box; transform-origin: center; animation: fly7 .9s cubic-bezier(.2,1.3,.4,1) backwards; animation-delay: calc(var(--i, 0) * .22s); }
+.illus.play .pop7 { transform-box: fill-box; transform-origin: center; animation: pop .6s 1.7s backwards; }
+@keyframes fade7 { from { opacity: 0; transform: translateY(10px); } }
+.illus.play .late7 { animation: fade7 .5s 2.4s backwards; }
+.illus.play .i-x7 { animation: draw .6s 2.9s ease backwards; }
+.illus [data-hot].on .i-piece7 { filter: brightness(1.25); }

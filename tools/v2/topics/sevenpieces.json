@@ -1,0 +1,555 @@
+{
+ "id": "sevenpieces",
+ "title": "The Seven Ancient Pieces of Hell",
+ "kind": "passage",
+ "hook": "Was the Christian hell revealed all at once, or assembled from older pieces?",
+ "tldr": "One popular history traces the Christian hell to seven older pieces: Egyptian judgment, a Persian bridge, a Jewish valley, the Greek soul, Enoch's fallen angels, the Maccabean martyrs and Roman punishment. By about 150 CE every part was in place. But Christians still disagreed about what the parts added up to.",
+ "big_idea": "Hell's parts were old; how they fit together was never settled.",
+ "points": [
+  {
+   "icon": "scale",
+   "title": "Judgment by deeds came early",
+   "text": "Egypt weighed the heart against the feather of Ma'at. Persia's bridge sorted souls by their deeds. The idea that the dead answer for how they lived is very old.",
+   "verses": [
+    "Psalm 62:12",
+    "Romans 2:6"
+   ]
+  },
+  {
+   "icon": "valley",
+   "title": "Fire came from a real valley",
+   "text": "Gehenna was the Valley of Hinnom, a place of child sacrifice that Jeremiah renamed the Valley of Slaughter. Later visionaries made it a fiery pit for oppressors.",
+   "verses": [
+    "Jeremiah 7:31-32",
+    "Mark 9:43-48"
+   ]
+  },
+  {
+   "icon": "person",
+   "title": "The immortal soul came from Greece",
+   "text": "Plato made death a courtroom. Curable souls were punished and purified; the incurable were hurled into Tartarus and never came out.",
+   "verses": []
+  },
+  {
+   "icon": "chain",
+   "title": "Chained angels came from Enoch",
+   "text": "1 Enoch expanded four verses in Genesis into the story of the Watchers, bound in darkness until judgment day. Jude quotes it and 2 Peter echoes it.",
+   "verses": [
+    "Genesis 6:1-4",
+    "Jude 1:14-15",
+    "2 Peter 2:4"
+   ]
+  },
+  {
+   "icon": "sun",
+   "title": "The final verdict came from martyrdom",
+   "text": "When Antiochus IV tortured faithful Jews, Daniel promised that many who sleep in the dust would rise, some to everlasting life and some to everlasting shame.",
+   "verses": [
+    "Daniel 12:2-3"
+   ]
+  },
+  {
+   "icon": "temple",
+   "title": "Rome supplied the torture chamber",
+   "text": "Rome burned, crucified and fed people to beasts, Christians among them. Some Christian writers began picturing God's justice like Rome's: prisons, torturers and pain fitted to the crime.",
+   "verses": []
+  },
+  {
+   "icon": "question",
+   "title": "Nothing was settled by 150 CE",
+   "text": "Justin Martyr said the wicked are punished as long as God wills them to exist. Others spoke of eternal fire. Later Origen hoped for restoration. The pieces were there; the verdict was not.",
+   "verses": []
+  }
+ ],
+ "sections": [
+  {
+   "h": "The claim: hell was assembled",
+   "icon": "puzzle",
+   "src": "web",
+   "summary": "A popular carousel argues that the Christian hell was assembled out of seven ancient pieces, each trying to answer one desperate question: what about justice? It follows historians such as Alan Bernstein and Bart Ehrman, who trace hell through Egypt, Mesopotamia, Persia, Greece, Rome and Judaism. This topic checks each piece against the sources and notes where the short version oversimplifies.",
+   "verses": []
+  },
+  {
+   "h": "Piece 1: the Egyptian scales",
+   "icon": "scale",
+   "src": "web",
+   "summary": "Egypt supplied some of the oldest beliefs in judgment after death. In Book of the Dead spell 125 the heart is weighed against the feather of Ma'at, goddess of truth. A heart heavy with wrongdoing was devoured by Ammit, part crocodile, part lion, part hippo. That meant a second death: the wicked were not kept alive to suffer forever, they ceased to exist.",
+   "verses": []
+  },
+  {
+   "h": "Fact check: Egypt also had fire pits",
+   "icon": "fire",
+   "src": "web",
+   "summary": "The short version says the wicked were simply erased. Egypt's netherworld books, such as the Amduat and the Book of Gates, also show the damned in pits of fire whose slaughter is decreed day after day, and spell 126 has a lake of fire. The goal was destruction, but the pictures of it were vivid and repeated. Annihilation and torment imagery sat side by side.",
+   "verses": []
+  },
+  {
+   "h": "Piece 2: the Persian bridge",
+   "icon": "path",
+   "src": "web",
+   "summary": "Zoroastrians of ancient Iran saw the world as a cosmic war between Truth (asha) and the Lie (druj). At death every soul crossed the Chinvat Bridge: wide for the righteous, razor-thin for the wicked, who fell into the House of Lies. At the end of time everyone would rise. A river of molten metal would burn the wicked clean and wash the House of Lies away forever.",
+   "verses": []
+  },
+  {
+   "h": "Fact check: late texts and a happy ending",
+   "icon": "scroll",
+   "src": "web",
+   "summary": "The detailed end-time story is known mainly from Middle Persian texts such as the Bundahishn, written down in the 9th century CE, though the Avesta alludes to it far earlier. Scholars still debate how much Persia shaped Jewish thought during the exile. Notice the Persian hell was temporary: it ends with everyone purified and evil destroyed, closer to restoration than to endless torment.",
+   "verses": []
+  },
+  {
+   "h": "Piece 3: the Jewish valley",
+   "icon": "valley",
+   "src": "web",
+   "summary": "Gehenna was a real valley outside Jerusalem, infamous for child sacrifice at Topheth. Jeremiah cursed it as the Valley of Slaughter, a place of God's judgment in history, where the dead of a defeated city would lie unburied. Later visionaries, as in 1 Enoch 27 and 90, reshaped it into a fiery pit reserved for oppressive powers and apostates.",
+   "verses": [
+    "2 Kings 23:10",
+    "Jeremiah 7:31-32",
+    "Jeremiah 19:6"
+   ]
+  },
+  {
+   "h": "Jesus and Gehenna",
+   "icon": "speech",
+   "src": "web",
+   "summary": "Jesus turned Gehenna on hypocritical religious leaders ('how will you escape the judgment of Gehenna?') and on anyone who caused 'the little ones' to stumble. To be fair to the record, he also used it in general warnings to his own disciples about anger, lust and fearing God, so it was not only aimed at leaders. See the Gehenna topic for how its meaning is debated.",
+   "verses": [
+    "Matthew 23:15",
+    "Matthew 23:33",
+    "Mark 9:42-47",
+    "Matthew 5:22",
+    "Matthew 10:28"
+   ]
+  },
+  {
+   "h": "Piece 4: the Greek soul",
+   "icon": "person",
+   "src": "web",
+   "summary": "In Greek myth Hades was the gloomy home of all the dead, and far below lay Tartarus, a prison for defeated gods like the Titans. Plato, with his immortal soul and hunger for justice, turned death into a courtroom. In the Phaedo, Gorgias and Republic most sinners are punished, purified and reborn into new lives. The incurably wicked are hurled into Tartarus and never come out.",
+   "verses": []
+  },
+  {
+   "h": "Why the Greek soul matters most",
+   "icon": "infinity",
+   "src": "web",
+   "summary": "Without an immortal soul, punishment eventually ends in death. With one, punishment can last as long as the soul does. Hebrew thought pictured a person as a living body (nephesh) that returns to dust, and Paul says God 'alone has immortality'. Many historians see the Greek idea of a naturally deathless soul as the hinge that made endless torment thinkable.",
+   "verses": [
+    "Genesis 2:7",
+    "1 Timothy 6:16"
+   ]
+  },
+  {
+   "h": "Piece 5: Enoch's new mythology",
+   "icon": "chain",
+   "src": "web",
+   "summary": "Genesis has four strange verses about 'sons of God' taking human wives. In the Book of the Watchers (1 Enoch 1-36, around the 3rd century BCE) these became an epic. Rebel angels taught weapons and sorcery, fathered giants whose spirits became demons, and were bound in dark valleys for seventy generations until judgment, then led to 'the abyss of fire'.",
+   "verses": [
+    "Genesis 6:1-4"
+   ]
+  },
+  {
+   "h": "Enoch in the New Testament",
+   "icon": "book",
+   "src": "web",
+   "summary": "Jude 14-15 quotes 1 Enoch 1:9 as Enoch's prophecy. 2 Peter 2:4 says God cast sinning angels into Tartarus in chains of darkness, and Jude 6 echoes the same story. Fragments of Enochic books turned up among the Dead Sea Scrolls. 'Everywhere' overstates it, but the book was widely read in Jesus' day and treasured by some early Christians.",
+   "verses": [
+    "Jude 1:6",
+    "Jude 1:14-15",
+    "2 Peter 2:4",
+    "1 Peter 3:19-20"
+   ]
+  },
+  {
+   "h": "Piece 6: the Maccabean martyrs",
+   "icon": "sun",
+   "src": "web",
+   "summary": "In 167 BCE the Greek king Antiochus IV outlawed Judaism, desecrated the temple and tortured to death those who would not give it up. 2 Maccabees 7 tells of a mother and her seven sons who died hoping God would raise them. Their revolt led to the temple's rededication, remembered at Hanukkah. The faithful would be vindicated; the tyrants would not have the last word.",
+   "verses": [
+    "Daniel 12:2-3"
+   ]
+  },
+  {
+   "h": "Fact check: Daniel's date and 'many'",
+   "icon": "scroll",
+   "src": "web",
+   "summary": "Most critical scholars date Daniel 7-12 to the Maccabean crisis, around 165 BCE; traditional scholars date the book to the 6th century BCE and read it as prediction. Either way, Daniel 12:2 is the Old Testament's clearest promise of resurrection. Note the wording: 'many' who sleep will awake, not all, to life or to 'shame and everlasting contempt'.",
+   "verses": [
+    "Daniel 12:2",
+    "Isaiah 66:24"
+   ]
+  },
+  {
+   "h": "Piece 7: Roman punishment",
+   "icon": "temple",
+   "src": "web",
+   "summary": "Rome punished its worst criminals with fire, beasts and crosses, and some of the condemned were Christians. Facing the flames in the mid-2nd century, Bishop Polycarp told the proconsul that his fire burns for an hour, but there is a fire of coming judgment and eternal punishment for the ungodly. Martyrs prayed for their persecutors, yet also longed for the tables to turn.",
+   "verses": [
+    "Acts 7:60",
+    "Revelation 6:9-10"
+   ]
+  },
+  {
+   "h": "God's justice in Rome's image",
+   "icon": "lock",
+   "src": "web",
+   "summary": "Around 200 CE Tertullian imagined the last judgment as the greatest show, with persecuting governors 'melting' in fiercer flames than they lit for Christians. The Apocalypse of Peter (early 2nd century) gave the first Christian tour of hell: blasphemers hung by their tongues, punishments fitted to the crime, angels as torturers. Christians increasingly pictured God's justice with Rome's prisons and torturers.",
+   "verses": []
+  },
+  {
+   "h": "By 150 CE: all the parts",
+   "icon": "puzzle",
+   "src": "web",
+   "summary": "By about 150 CE the Christian hell had all its parts: judgment by deeds, imprisoned fallen angels, fire, the immortal soul, and the dead raised for a final verdict. Each piece answered the same cry: what about justice for victims, martyrs and the oppressed?",
+   "verses": []
+  },
+  {
+   "h": "But nothing was settled",
+   "icon": "question",
+   "src": "web",
+   "summary": "The parts did not yet agree. Justin Martyr wrote that souls are not immortal by nature and that the wicked are punished 'so long as God wills them to exist'. Irenaeus spoke of eternal fire yet said life is God's gift. Clement and Origen soon taught a purifying, healing punishment. Eternal conscious torment became the majority view only later, with Augustine.",
+   "verses": []
+  },
+  {
+   "h": "What this history does and does not prove",
+   "icon": "bulb",
+   "src": "web",
+   "summary": "Similar ideas do not prove borrowing, and where an idea came from does not settle whether it is true. Scripture itself speaks of judgment by deeds and of fire. What the history does show is that many vivid details of the popular hell, from torturers to an indestructible soul, came from outside the Bible and arrived after it.",
+   "verses": [
+    "Romans 2:6",
+    "Revelation 20:12"
+   ]
+  }
+ ],
+ "visuals": [
+  {
+   "type": "timeline",
+   "title": "Seven pieces over two thousand years",
+   "caption": "Dates are approximate; several are debated.",
+   "events": [
+    {
+     "date": "c. 1550 BCE",
+     "label": "Egypt: the weighed heart",
+     "note": "Book of the Dead spell 125; Ammit devours the heavy heart."
+    },
+    {
+     "date": "Avesta, written 9th c. CE",
+     "label": "Persia: the Chinvat Bridge",
+     "note": "Bridge, House of Lies, then a purifying river of molten metal."
+    },
+    {
+     "date": "c. 600 BCE",
+     "label": "Judah: the Valley of Slaughter",
+     "note": "Jeremiah curses the Hinnom valley of child sacrifice."
+    },
+    {
+     "date": "c. 380 BCE",
+     "label": "Greece: Plato's courtroom",
+     "note": "Immortal soul; incurable sinners stay in Tartarus forever."
+    },
+    {
+     "date": "c. 250 BCE",
+     "label": "Enoch: chained Watchers",
+     "note": "Rebel angels bound in darkness until judgment day."
+    },
+    {
+     "date": "167-164 BCE",
+     "label": "Maccabees: martyrs and Daniel",
+     "note": "Many who sleep will rise to life or everlasting shame."
+    },
+    {
+     "date": "c. 155 CE",
+     "label": "Rome: Polycarp at the stake",
+     "note": "Fire for an hour versus the eternal fire of judgment."
+    },
+    {
+     "date": "c. 150 CE",
+     "label": "All parts in place",
+     "note": "But Christians still disagreed about the final outcome."
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "The short version and the fuller record",
+   "left": {
+    "label": "The carousel says",
+    "items": [
+     "Egypt's wicked were simply erased",
+     "Persia's wicked fell into the House of Lies",
+     "Jesus aimed Gehenna at religious leaders",
+     "All who sleep in the dust will rise",
+     "By Jesus' day Enoch was everywhere",
+     "Rome shaped how Christians pictured hell"
+    ]
+   },
+   "right": {
+    "label": "The sources add",
+    "items": [
+     "Netherworld books also show fire pits and a lake of fire",
+     "Then all are purified and hell itself is destroyed",
+     "He also warned his own disciples with it",
+     "Daniel 12:2 says 'many', not all",
+     "Widely read and quoted by Jude, not universal",
+     "Jewish apocalypses also fed these tours of hell"
+    ]
+   }
+  },
+  {
+   "type": "tree",
+   "title": "Five parts by 150 CE, and where each came from",
+   "root": "Hell around 150 CE",
+   "children": [
+    {
+     "label": "Judgment by deeds",
+     "note": "Egyptian scales and the Persian bridge"
+    },
+    {
+     "label": "Imprisoned fallen angels",
+     "note": "Enoch's Watchers, echoed in Jude and 2 Peter"
+    },
+    {
+     "label": "Fire",
+     "note": "The Hinnom valley, then Roman pyres"
+    },
+    {
+     "label": "The immortal soul",
+     "note": "Plato's soul that cannot die"
+    },
+    {
+     "label": "Raised for a final verdict",
+     "note": "Persian resurrection and Maccabean martyrs (Daniel 12)"
+    }
+   ]
+  }
+ ],
+ "mythfact": [
+  {
+   "myth": "Hell as we picture it was revealed whole in the Bible.",
+   "fact": "Its imagery built up over centuries, drawing on Egyptian, Persian, Greek, Jewish apocalyptic and Roman ideas, and took final popular shape long after the New Testament."
+  },
+  {
+   "myth": "Every ancient hell was eternal torment.",
+   "fact": "Egypt's wicked were devoured into nonexistence, Persia's hell ends in purification, and Plato reserved endless Tartarus only for the incurable few."
+  },
+  {
+   "myth": "The early church agreed on eternal conscious torment.",
+   "fact": "Around 150 CE Justin spoke of punishment 'so long as God wills', and soon Clement and Origen taught healing punishment."
+  }
+ ],
+ "terms": [
+  {
+   "term": "Ma'at",
+   "meaning": "Egyptian goddess and principle of truth and order; her feather balanced against the heart of the dead."
+  },
+  {
+   "term": "Ammit",
+   "meaning": "The 'devourer of the dead': part crocodile, lion and hippo, she ate hearts that failed judgment."
+  },
+  {
+   "term": "Chinvat Bridge",
+   "meaning": "Zoroastrian bridge of judgment: wide for the righteous, razor-thin for the wicked."
+  },
+  {
+   "term": "Frashokereti",
+   "meaning": "Zoroastrian final renovation: the dead rise, molten metal purifies all, and evil is destroyed."
+  },
+  {
+   "term": "Watchers",
+   "meaning": "Rebel angels in 1 Enoch who taught forbidden arts, fathered giants and were bound until judgment."
+  },
+  {
+   "term": "Lex talionis",
+   "meaning": "'An eye for an eye': punishment matching the crime, the pattern of the Apocalypse of Peter's tortures."
+  }
+ ],
+ "quotes": [
+  {
+   "text": "You threaten me with a fire that burns for an hour and is speedily quenched; so you know nothing of the fire of the judgement to come…",
+   "who": "Polycarp, Martyrdom of Polycarp 11"
+  },
+  {
+   "text": "Those who are incurable are thrust into Tartarus, from which they never come out.",
+   "who": "Summary of Plato's Phaedo (Jowett)"
+  },
+  {
+   "text": "Others are punished so long as God wills them to exist and to be punished.",
+   "who": "Justin Martyr, Dialogue with Trypho 5"
+  }
+ ],
+ "verses": [
+  {
+   "ref": "Genesis 6:1-4",
+   "role": "The four verses about the sons of God that 1 Enoch spun into the Watchers epic."
+  },
+  {
+   "ref": "Jeremiah 7:31-32",
+   "role": "Hinnom becomes the Valley of Slaughter, a judgment in history on child sacrifice."
+  },
+  {
+   "ref": "Daniel 12:2",
+   "role": "Many who sleep will rise, some to life, some to everlasting shame: born in martyrdom."
+  },
+  {
+   "ref": "Mark 9:42-47",
+   "role": "Jesus aims Gehenna at those who cause the little ones to stumble."
+  },
+  {
+   "ref": "Matthew 23:33",
+   "role": "Jesus turns Gehenna on hypocritical religious leaders."
+  },
+  {
+   "ref": "Jude 1:14-15",
+   "role": "Jude quotes 1 Enoch 1:9 as prophecy."
+  },
+  {
+   "ref": "2 Peter 2:4",
+   "role": "Sinning angels held in Tartarus in chains of darkness until judgment."
+  },
+  {
+   "ref": "1 Timothy 6:16",
+   "role": "God alone has immortality, unlike Plato's naturally deathless soul."
+  },
+  {
+   "ref": "Romans 2:6",
+   "role": "Scripture's own teaching that God repays each person according to their deeds."
+  }
+ ],
+ "objections": [
+  {
+   "claim": "Similarity is not borrowing. Calling hell a pagan patchwork is the genetic fallacy.",
+   "kind": "philosophical",
+   "strongest": "Judgment and retribution are near-universal human intuitions, so parallels are expected. Where a belief came from cannot show it is false. Jesus himself taught judgment with fire; Christians accept it because of him, not Plato.",
+   "response": "Agreed: origins cannot prove a belief false, and Scripture does teach judgment by deeds. The point is narrower. The details many people treat as biblical, such as a soul that cannot die, torturers fitting pain to crimes and fire that never consumes, are hard to find in the Bible and easy to trace in Greek and Roman sources. History helps us separate what Scripture says from what was added later.",
+   "verses": [
+    "Romans 2:6",
+    "Matthew 10:28"
+   ],
+   "sources": [
+    "https://evidenceforchristianity.org/did-christianity-borrow-its-idea-of-punishment-and-judgment-from-the-teachings-of-plato/",
+    "https://embracethetruth.org/explore/was-jesus-just-a-zoroastrian-knockoff"
+   ]
+  },
+  {
+   "claim": "Persian influence is anachronistic: the Zoroastrian texts describing hell were written down in the 9th century CE.",
+   "kind": "historical",
+   "strongest": "The Bundahishn and other detailed texts are centuries later than the New Testament. Zoroastrian writers may have borrowed from Jews and Christians, not the other way round. Scholars like Edwin Yamauchi call much of the parallel-hunting superficial.",
+   "response": "This is a fair warning, and this topic labels the Persian piece as debated. The Avesta does allude to the bridge, judgment and renovation much earlier, and Jews lived under Persian rule for two centuries. But the detailed molten-metal scene is late. Even so, the Persian story ends in purification of everyone, so if it influenced anything, it points away from endless torment.",
+   "verses": [],
+   "sources": [
+    "https://embracethetruth.org/explore/was-jesus-just-a-zoroastrian-knockoff",
+    "https://en.wikipedia.org/wiki/Frashokereti"
+   ]
+  },
+  {
+   "claim": "Jesus spoke about Gehenna more than anyone. Hell comes from him, not from Rome or Plato.",
+   "kind": "scriptural",
+   "strongest": "Of the twelve New Testament uses of Gehenna, eleven come from Jesus. He warned of unquenchable fire and eternal punishment. Polycarp's eternal fire simply repeats Matthew 25:41 and 46.",
+   "response": "Jesus clearly warned of judgment in Gehenna, using a real valley his hearers knew from Jeremiah. The question is what he meant by it: national catastrophe, destruction, purifying fire or endless torment. Those readings are weighed in the Gehenna and eternal topics. This history shows that the later picture of a torture chamber run by angels comes from texts like the Apocalypse of Peter, not from the Gospels.",
+   "verses": [
+    "Matthew 25:46",
+    "Mark 9:43-48",
+    "Jeremiah 7:32"
+   ],
+   "sources": [
+    "https://www.gty.org/blogs/B110426/for-those-who-rail-against-hell",
+    "https://en.wikipedia.org/wiki/Apocalypse_of_Peter"
+   ]
+  }
+ ],
+ "related": [
+  "origins",
+  "secondtemple",
+  "pagan",
+  "gehenna",
+  "tartarus",
+  "jude",
+  "early",
+  "augustine",
+  "eternal"
+ ],
+ "sources": [
+  {
+   "title": "The Formation of Hell (Alan E. Bernstein, Cornell)",
+   "url": "https://cornellpress.cornell.edu/book/9780801428937/the-formation-of-hell/",
+   "note": "Scholarly history of hell from Egypt, Mesopotamia, Greece and Rome to early Christianity."
+  },
+  {
+   "title": "Ammit",
+   "url": "https://en.wikipedia.org/wiki/Ammit",
+   "note": "Weighing of the heart, Ammit, the second death and the lake of fire in spell 126."
+  },
+  {
+   "title": "Amduat (Factum Arte)",
+   "url": "https://www.factum-arte.com/resources/files/ff/project_related_materials/hours_leaflet_pdf_web_1.pdf",
+   "note": "Egyptian netherworld book showing pits of the damned slaughtered day after day."
+  },
+  {
+   "title": "Frashokereti",
+   "url": "https://en.wikipedia.org/wiki/Frashokereti",
+   "note": "Zoroastrian final renovation; detailed texts are late (Bundahishn, 9th century)."
+  },
+  {
+   "title": "Phaedo, by Plato (Project Gutenberg)",
+   "url": "https://www.gutenberg.org/files/1658/1658-h/1658-h.htm",
+   "note": "Judgment by deeds; incurable souls thrust into Tartarus forever."
+  },
+  {
+   "title": "Book of Enoch",
+   "url": "https://en.wikipedia.org/wiki/Book_of_Enoch",
+   "note": "Book of the Watchers, its dating, and Jude's quotation of 1 Enoch 1:9."
+  },
+  {
+   "title": "Apocalypse of Peter",
+   "url": "https://en.wikipedia.org/wiki/Apocalypse_of_Peter",
+   "note": "First Christian tour of hell; punishments fitted to crimes."
+  },
+  {
+   "title": "Did Christianity borrow from Plato?",
+   "url": "https://evidenceforchristianity.org/did-christianity-borrow-its-idea-of-punishment-and-judgment-from-the-teachings-of-plato/",
+   "note": "Christian apologist answer: judgment did not originate with Plato."
+  },
+  {
+   "title": "Was Jesus just a Zoroastrian knockoff?",
+   "url": "https://embracethetruth.org/explore/was-jesus-just-a-zoroastrian-knockoff",
+   "note": "Apologetic critique of Persian borrowing claims, drawing on Yamauchi."
+  },
+  {
+   "title": "For Those Who Rail Against Hell (Grace to You)",
+   "url": "https://www.gty.org/blogs/B110426/for-those-who-rail-against-hell",
+   "note": "Traditional view: Jesus spoke most about Gehenna."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "In Egypt's weighing of the heart, what happened to a heart heavy with wrongdoing?",
+   "options": [
+    "Ammit devoured it, a second death",
+    "It was burned forever in Tartarus",
+    "It crossed a razor-thin bridge"
+   ],
+   "answer": 0,
+   "why": "Ammit ate the heart, and the person ceased to exist. Egypt's netherworld books also show fire pits for the damned."
+  },
+  {
+   "q": "How does the Persian story of the end of time finish?",
+   "options": [
+    "The wicked suffer forever in the House of Lies",
+    "Everyone is purified by molten metal and evil is destroyed",
+    "Souls are reborn into new lives"
+   ],
+   "answer": 1,
+   "why": "In the Frashokereti the dead rise, molten metal purifies all, and the House of Lies itself is washed away."
+  },
+  {
+   "q": "What did Justin Martyr write around 150 CE about the wicked?",
+   "options": [
+    "They are tortured by angels forever",
+    "They are punished as long as God wills them to exist",
+    "They are reborn into new bodies"
+   ],
+   "answer": 1,
+   "why": "Justin denied the soul was immortal by nature, one sign that the meaning of hell was not yet settled."
+  }
+ ],
+ "reflect": "If a picture of hell was shaped by the cruelty of Rome, how would you tell it apart from God's own justice?"
+}

@@ -452,5 +452,65 @@
    "manifest his life": "manifest his life",
    "\"Whose life will you manifest when you wake up tomorrow?\"": "\"Whose life will you manifest when you wake up tomorrow?\""
   }
+ },
+ "sevenpieces": {
+  "title": "Seven pieces, one picture",
+  "caption": "Seven older ideas fly in and lock together into the picture of hell held around 150 CE. Tap each piece to see what it added and what the sources say.",
+  "hotspots": [
+   {
+    "id": "egypt",
+    "label": "Egyptian scales",
+    "text": "The heart was weighed against the feather of Ma'at. A heavy heart was eaten by Ammit: a second death, not endless pain. Egypt's netherworld books also show fiery pits for the damned."
+   },
+   {
+    "id": "persia",
+    "label": "Persian bridge",
+    "text": "Every soul crossed the Chinvat Bridge, wide for the righteous, razor-thin for the wicked. At the end all rise, molten metal purifies everyone and the House of Lies is destroyed. The detailed texts are 9th century CE."
+   },
+   {
+    "id": "gehenna",
+    "label": "Jewish valley",
+    "text": "Gehenna, the Hinnom valley of child sacrifice, became Jeremiah's Valley of Slaughter (Jeremiah 7:32). Later visionaries made it a fiery pit; Jesus aimed it at hypocrites and those who make little ones stumble."
+   },
+   {
+    "id": "greece",
+    "label": "Greek soul",
+    "text": "Plato's immortal soul faced a courtroom after death. Most were punished, purified and reborn; the incurable stayed in Tartarus forever. A soul that cannot die is what makes endless punishment possible."
+   },
+   {
+    "id": "enoch",
+    "label": "Enoch's Watchers",
+    "text": "1 Enoch turned Genesis 6:1-4 into an epic of rebel angels chained in darkness until judgment. Jude 14-15 quotes it; 2 Peter 2:4 echoes it."
+   },
+   {
+    "id": "macc",
+    "label": "Maccabean martyrs",
+    "text": "Under Antiochus IV (167 BCE) the faithful were tortured to death. Daniel 12:2 promised that many who sleep would rise, some to everlasting life, some to everlasting shame."
+   },
+   {
+    "id": "rome",
+    "label": "Roman punishment",
+    "text": "Rome used fire, beasts and crosses. Polycarp contrasted Rome's hour-long fire with the fire of judgment. Tertullian and the Apocalypse of Peter pictured God's justice with Rome's torturers."
+   },
+   {
+    "id": "core",
+    "label": "By 150 CE",
+    "text": "Judgment by deeds, imprisoned fallen angels, fire, the immortal soul and a final verdict were all in place. But Justin, Irenaeus, Clement and Origen still disagreed on how it ends."
+   }
+  ],
+  "svg_labels": {
+   "Egypt": "Egypt",
+   "Persia": "Persia",
+   "Gehenna": "Gehenna",
+   "Greece": "Greece",
+   "Enoch": "Enoch",
+   "Maccabees": "Maccabees",
+   "Rome": "Rome",
+   "By 150 CE, the Christian": "By 150 CE, the Christian",
+   "hell had all its parts.": "hell had all its parts.",
+   "Judgment by deeds · Fallen angels": "Judgment by deeds · Fallen angels",
+   "Fire · Immortal soul · Final verdict": "Fire · Immortal soul · Final verdict",
+   "But nothing was settled.": "But nothing was settled."
+  }
  }
 }
