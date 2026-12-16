@@ -46,7 +46,7 @@ for bid, b in books_raw.items():
 PERSP = {}
 for f in sorted(os.listdir(os.path.join(D, 'perspectives'))) if os.path.isdir(os.path.join(D, 'perspectives')) else []:
     for k, v in json.load(open(os.path.join(D, 'perspectives', f))).items():
-        PERSP.setdefault(k, []).extend(v)
+        PERSP.setdefault(k, []).extend({a: b for a, b in x.items() if a != 'article'} for x in v)
 STAGE_ICON = {'parables': 'seed', 'objections': 'shield', 'start': 'compass', 'words': 'speech', 'history': 'hourglass', 'theology': 'puzzle', 'verses': 'scroll', 'character': 'scale', 'alternative': 'dove'}
 stages = []
 for st in STAGES:
@@ -79,7 +79,7 @@ if os.path.isdir(TA_DIR):
     for f in sorted(os.listdir(TA_DIR)):
         if f.startswith('persp_') and f.endswith('.json'):
             for k, v in json.load(open(os.path.join(TA_DIR, f))).items():
-                ta['persp'].setdefault(k, []).extend(v)
+                ta['persp'].setdefault(k, []).extend({a: b for a, b in x.items() if a != 'article'} for x in v)
     st = os.path.join(TA_DIR, 'stages_ta.json')
     if os.path.exists(st):
         st = json.load(open(st)); ta['titles'] = st.get('topics', {}); ta['stages'] = st.get('stages', {}); ta['books'] = st.get('books', {})

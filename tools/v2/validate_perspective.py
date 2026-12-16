@@ -17,6 +17,7 @@ for tid, lst in d.items():
     if tid not in known and tid not in ('readparables', 'isaiah33', 'james36'): errs.append(f'unknown topic id {tid}')
     for i, x in enumerate(lst):
         w = f'{tid}[{i}]'
+        x = dict(x, url=x.get('url') or x.get('article'))
         if x.get('url') not in arts: errs.append(f'{w}: url not one of the local articles: {x.get("url")}'); continue
         if not arts[x['url']].startswith(x.get('title', '#')): errs.append(f'{w}: title must match the article first line')
         W(x.get('summary'), 90, w + '.summary')
