@@ -512,5 +512,55 @@
    "Fire · Immortal soul · Final verdict": "Fire · Immortal soul · Final verdict",
    "But nothing was settled.": "But nothing was settled."
   }
+ },
+ "hadesemptied": {
+  "title": "Hades emptied",
+  "caption": "Hades is where the dead waited, the rich man among them. Christ holds its keys; it gives up its dead to be judged, and then Death and Hades are thrown into the lake of fire. Tap each part.",
+  "hotspots": [
+   {
+    "id": "hades",
+    "label": "Hades",
+    "text": "Sheol in Hebrew, Hades in Greek: where all the dead went (Genesis 37:35). Jesus went there and was not abandoned to it (Acts 2:31)."
+   },
+   {
+    "id": "rich",
+    "label": "The rich man",
+    "text": "Luke 16:23: \"in Hades, being in torment, he lifted up his eyes.\" His setting is Hades, with a great chasm fixed between him and Abraham’s side (16:26), not Gehenna or the lake."
+   },
+   {
+    "id": "keys",
+    "label": "The keys",
+    "text": "Revelation 1:18: \"I was dead, and behold I am alive forevermore, and I have the keys of Death and Hades.\" God had promised to ransom from Sheol (Hosea 13:14)."
+   },
+   {
+    "id": "judged",
+    "label": "Judged by deeds",
+    "text": "Revelation 20:13: Death and Hades gave up the dead in them, and they were judged, each one of them, according to what they had done."
+   },
+   {
+    "id": "lake",
+    "label": "The lake of fire",
+    "text": "Revelation 20:14: Death and Hades were thrown into the lake of fire. This is the second death. The waiting place itself ends."
+   },
+   {
+    "id": "when",
+    "label": "When it closes",
+    "text": "Full preterists, like the study this topic draws on, say AD 70: nobody goes to Hades today. Most Christians say at a future resurrection (2 Timothy 2:18). An ancient tradition adds that Christ led the righteous out at His rising."
+   }
+  ],
+  "svg_labels": {
+   "Christ holds the keys": "Christ holds the keys",
+   "Revelation 1:18": "Revelation 1:18",
+   "Judged by deeds": "Judged by deeds",
+   "Revelation 20:13": "Revelation 20:13",
+   "HADES": "HADES",
+   "the rich man": "the rich man",
+   "Abraham’s side": "Abraham’s side",
+   "Death &amp; Hades": "Death &amp; Hades",
+   "Lake of fire: the second death": "Lake of fire: the second death",
+   "When does it close?": "When does it close?",
+   "AD 70 · at Easter (in part)": "AD 70 · at Easter (in part)",
+   "· at a future judgment": "· at a future judgment"
+  }
  }
 }

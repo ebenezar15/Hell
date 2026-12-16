@@ -52,6 +52,7 @@ STAGES = [
    ("bookoflife", "The Book of Life", [("jew",36),("hfd",26)]),
    ("lakeoffire", "The Lake of Fire", [("jew",37),("hfd",27)]),
    ("lakeidentity", "Who Is Thrown Into the Lake of Fire?", []),
+  ("hadesemptied", "Hades Emptied: Where Is the Rich Man Now?", []),
    ("isaiah33", "Who Can Dwell With Everlasting Burnings?", []),
    ("james36", "A Tongue Set on Fire by Gehenna", []),
    ("verdict", "What the Verses Add Up To", [("jew",38)]),

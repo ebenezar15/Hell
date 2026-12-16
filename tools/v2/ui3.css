@@ -329,3 +329,33 @@ body.story-open { overflow: hidden; }
 .illus.play .late7 { animation: fade7 .5s 2.4s backwards; }
 .illus.play .i-x7 { animation: draw .6s 2.9s ease backwards; }
 .illus [data-hot].on .i-piece7 { filter: brightness(1.25); }
+/* hadesemptied */
+.illus .i-key8 { fill: none; stroke: #d8a93a; stroke-width: 6; stroke-linecap: round; } .illus .i-key8h { fill: var(--surface); stroke: #d8a93a; stroke-width: 3; }
+.illus .i-throne8 { fill: color-mix(in srgb, #d8a93a 70%, var(--surface)); stroke: var(--ink); stroke-width: 1.5; }
+.illus .i-throne8g { fill: #d8a93a; opacity: .25; }
+.illus .i-risen8 { fill: var(--water); }
+.illus .i-hades8 { fill: color-mix(in srgb, var(--ink) 78%, var(--surface)); }
+.illus .i-hades8e { fill: none; stroke: var(--muted); stroke-width: 2.5; stroke-dasharray: 6 6; }
+.illus .i-hades8t { fill: var(--surface); font: 800 20px var(--font); }
+.illus .i-chasm8 { stroke: var(--bad); stroke-width: 3; stroke-dasharray: 3 6; }
+.illus .i-dead8 { fill: color-mix(in srgb, var(--surface) 70%, var(--muted)); }
+.illus .i-abr8 { fill: var(--water); opacity: .35; }
+.illus .i-sub8 { fill: var(--muted); font: 700 15px var(--font); }
+.illus .i-sub8w { fill: var(--surface); font-size: 15px; }
+.illus .i-fl8 { fill: none; stroke: var(--bad); stroke-width: 3.5; stroke-linecap: round; }
+.illus .i-crate8 { fill: color-mix(in srgb, var(--ink) 80%, var(--surface)); stroke: var(--bad); stroke-width: 2; }
+.illus .i-crate8t { fill: var(--surface); font: 800 13px var(--font); }
+.illus .i-when8 { fill: var(--surface-2); stroke: var(--line); stroke-width: 2; }
+.illus .i-clock8 { fill: none; stroke: var(--accent); stroke-width: 3; } .illus .i-clock8h { fill: none; stroke: var(--accent); stroke-width: 3; stroke-linecap: round; }
+@keyframes key8 { from { transform: translateY(-60px) rotate(-90deg); opacity: 0; } }
+@keyframes up8 { from { transform: translate(var(--dx), 190px) scale(.6); opacity: 0; } }
+@keyframes out8 { to { opacity: .25; } }
+@keyframes empty8 { from { opacity: 0; } }
+@keyframes sink8 { 0% { transform: translate(-300px, -170px); opacity: 0; } 15% { opacity: 1; } 80% { transform: none; } 100% { transform: translateY(14px); opacity: .55; } }
+@keyframes glow8 { 50% { transform: scale(1.25); opacity: .5; } }
+.illus.play .key8 { transform-box: fill-box; transform-origin: center; animation: key8 .9s cubic-bezier(.2,1.3,.4,1) backwards; }
+.illus.play .up8 { transform-box: fill-box; transform-origin: center; animation: up8 1s cubic-bezier(.3,1.1,.4,1) backwards; animation-delay: calc(1s + var(--i,0) * .18s); }
+.illus.play .out8 { animation: out8 .8s 1.1s forwards; }
+.illus.play .empty8 { animation: empty8 .5s 1.9s backwards; }
+.illus.play .sink8 { animation: sink8 1.6s 2.4s ease-in forwards; }
+.illus .glow8 { transform-box: fill-box; transform-origin: center; animation: glow8 3s ease-in-out infinite; }

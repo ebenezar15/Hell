@@ -322,4 +322,39 @@ window.ILLUSTRATIONS = {
       </g></g>
     </svg>`
   },
+  hadesemptied: {
+    title: 'Hades emptied',
+    caption: 'Hades is where the dead waited, the rich man among them. Christ holds its keys; it gives up its dead to be judged, and then Death and Hades are thrown into the lake of fire. Tap each part.',
+    hotspots: [
+      { id: 'hades', label: 'Hades', text: 'Sheol in Hebrew, Hades in Greek: where all the dead went (Genesis 37:35). Jesus went there and was not abandoned to it (Acts 2:31).' },
+      { id: 'rich', label: 'The rich man', text: 'Luke 16:23: "in Hades, being in torment, he lifted up his eyes." His setting is Hades, with a great chasm fixed between him and Abraham’s side (16:26), not Gehenna or the lake.' },
+      { id: 'keys', label: 'The keys', text: 'Revelation 1:18: "I was dead, and behold I am alive forevermore, and I have the keys of Death and Hades." God had promised to ransom from Sheol (Hosea 13:14).' },
+      { id: 'judged', label: 'Judged by deeds', text: 'Revelation 20:13: Death and Hades gave up the dead in them, and they were judged, each one of them, according to what they had done.' },
+      { id: 'lake', label: 'The lake of fire', text: 'Revelation 20:14: Death and Hades were thrown into the lake of fire. This is the second death. The waiting place itself ends.' },
+      { id: 'when', label: 'When it closes', text: 'Full preterists, like the study this topic draws on, say AD 70: nobody goes to Hades today. Most Christians say at a future resurrection (2 Timothy 2:18). An ancient tradition adds that Christ led the righteous out at His rising.' },
+    ],
+    svg: `<svg viewBox="0 0 640 500" role="img" aria-label="The dead rise out of Hades to be judged, Christ holds the keys, and Hades is thrown into the lake of fire">
+      <g data-hot="keys" class="hot"><g class="key8"><circle cx="70" cy="62" r="20" class="i-key8"/><circle cx="70" cy="62" r="7" class="i-key8h"/><path d="M90 62H160M140 62v16M152 62v12" class="i-key8"/></g>
+        <text x="100" y="114" class="i-lbl" data-w="170" text-anchor="middle">Christ holds the keys</text><text x="100" y="134" class="i-sub" data-w="170" text-anchor="middle">Revelation 1:18</text></g>
+      <g data-hot="judged" class="hot"><g class="glow8"><circle cx="480" cy="62" r="40" class="i-throne8g"/></g><path d="M458 84V46a22 22 0 0 1 44 0V84Z M450 84h60v10h-60z" class="i-throne8"/>
+        ${[0,1,2,3,4].map(k => `<g class="up8" style="--i:${k};--dx:${-250 + k * 12}px"><circle cx="${400 + k * 40}" cy="140" r="8" class="i-risen8"/><path d="M${392 + k * 40} 152h16v22h-16z" class="i-risen8"/></g>`).join('')}
+        <text x="480" y="200" class="i-lbl" data-w="210" text-anchor="middle">Judged by deeds</text><text x="480" y="220" class="i-sub" data-w="210" text-anchor="middle">Revelation 20:13</text></g>
+      <path d="M200 212Q290 120 385 150" class="flow-dash i-up"/>
+      <g data-hot="hades" class="hot"><path d="M40 380V270a140 72 0 0 1 280 0V380Z" class="i-hades8"/><g class="empty8"><path d="M40 380V270a140 72 0 0 1 280 0V380Z" class="i-hades8e"/></g>
+        <text x="180" y="244" class="i-hades8t" data-w="120" text-anchor="middle">HADES</text></g>
+      <path d="M232 268V376" class="i-chasm8"/>
+      <g data-hot="rich" class="hot"><g class="out8">${[0,1,2,3].map(k => `<circle cx="${72 + k * 40}" cy="320" r="9" class="i-dead8"/><path d="M${63 + k * 40} 333h18v28h-18z" class="i-dead8"/>`).join('')}</g>
+        <text x="132" y="296" class="i-sub8 i-sub8w" data-w="150" text-anchor="middle">the rich man</text></g>
+      <g class="out8"><circle cx="276" cy="306" r="22" class="i-abr8"/><circle cx="276" cy="320" r="9" class="i-dead8"/><path d="M267 333h18v28h-18z" class="i-dead8"/></g>
+      <text x="276" y="396" class="i-sub8" data-w="110" text-anchor="middle">Abraham’s side</text>
+      <path d="M300 384Q350 410 368 428" class="flow-dash i-arrow"/>
+      <g data-hot="lake" class="hot"><ellipse cx="480" cy="440" rx="150" ry="30" class="i-lake"/>
+        ${[0,1,2,3,4,5].map(k => `<path class="flick i-fl8" style="animation-delay:${(k * .2).toFixed(1)}s" d="M${380 + k * 38} 436q8 -24 16 0q8 -32 16 0"/>`).join('')}
+        <g class="sink8"><rect x="420" y="394" width="120" height="30" rx="8" class="i-crate8"/><text x="480" y="414" class="i-crate8t" data-w="108" text-anchor="middle">Death &amp; Hades</text></g>
+        <text x="480" y="492" class="i-lbl" data-w="260" text-anchor="middle">Lake of fire: the second death</text></g>
+      <g data-hot="when" class="hot"><rect x="372" y="250" width="232" height="104" rx="16" class="i-when8"/><circle cx="400" cy="280" r="14" class="i-clock8"/><path d="M400 272v8l6 4" class="i-clock8h"/>
+        <text x="500" y="286" class="i-lbl" data-w="170" text-anchor="middle">When does it close?</text>
+        <text x="488" y="314" class="i-sub" data-w="200" text-anchor="middle">AD 70 · at Easter (in part)</text><text x="488" y="336" class="i-sub" data-w="200" text-anchor="middle">· at a future judgment</text></g>
+    </svg>`
+  },
 };
